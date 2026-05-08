@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://cqnamy2qju0kn"]
+
+[ext_resource type="Script" uid="uid://b4d0juig82f42" path="res://assets/scripts/laser.gd" id="1_a7dhc"]
+[ext_resource type="Texture2D" uid="uid://c6rm4of8u2ir0" path="res://assets/images/Export/Base/FX/vulcan_3.png" id="1_xmihv"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_a7dhc"]
+radius = 2.0
+height = 20.0
+
+[node name="laser" type="Area2D" unique_id=1143319558]
+collision_layer = 4
+collision_mask = 3
+script = ExtResource("1_a7dhc")
+
+[node name="SpriteLaser" type="Sprite2D" parent="." unique_id=696507670]
+position = Vector2(0, -10)
+scale = Vector2(1, 1.4285713)
+texture = ExtResource("1_xmihv")
+
+[node name="CollisionLaser2D" type="CollisionShape2D" parent="." unique_id=196474592]
+position = Vector2(0, -9)
+shape = SubResource("CapsuleShape2D_a7dhc")
+
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." unique_id=1283803037]
+position = Vector2(0, 14)
+rect = Rect2(-2, -10, 4, 3)
+
+[connection signal="area_entered" from="." to="." method="_on_area_entered"]
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="screen_exited" from="VisibleOnScreenNotifier2D" to="." method="_on_visible_on_screen_notifier_2d_screen_exited"]

@@ -1,0 +1,145 @@
+[gd_scene format=3 uid="uid://cg0tc0jovpis0"]
+
+[ext_resource type="Script" uid="uid://pkm0aqp0xust" path="res://assets/scripts/game_over.gd" id="1_tbwuq"]
+[ext_resource type="FontFile" uid="uid://b6y5n6ecwmjc2" path="res://assets/fonts/Pixel Game.otf" id="1_xeevv"]
+[ext_resource type="Texture2D" uid="uid://d0ndt51y7amfh" path="res://assets/images/Export/Base/FX/Start game.png" id="2_wqhvx"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0nqlu"]
+bg_color = Color(0.12600002, 0.1753, 0.3, 0.57254905)
+corner_radius_top_left = 25
+corner_radius_bottom_right = 25
+
+[sub_resource type="LabelSettings" id="LabelSettings_xeevv"]
+font = ExtResource("1_xeevv")
+font_size = 40
+outline_size = 5
+outline_color = Color(0.18503332, 0.16899998, 0.65, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_tbwuq"]
+font = ExtResource("1_xeevv")
+font_size = 40
+
+[sub_resource type="LabelSettings" id="LabelSettings_wqhvx"]
+font = ExtResource("1_xeevv")
+font_size = 40
+
+[sub_resource type="LabelSettings" id="LabelSettings_racf3"]
+font = ExtResource("1_xeevv")
+font_size = 20
+
+[node name="GameOver" type="Control" unique_id=744240654]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_tbwuq")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1043871229]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.5294118)
+
+[node name="Panel" type="Panel" parent="." unique_id=155590122]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -212.0
+offset_top = -111.0
+offset_right = 212.0
+offset_bottom = 125.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_0nqlu")
+
+[node name="GameOverLabel" type="Label" parent="Panel" unique_id=965312240]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -20.0
+offset_right = 20.0
+offset_bottom = 23.0
+grow_horizontal = 2
+text = "GAME OVER"
+label_settings = SubResource("LabelSettings_xeevv")
+
+[node name="HighScore" type="Label" parent="Panel" unique_id=222195404]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -76.0
+offset_top = 19.0
+offset_right = 84.0
+offset_bottom = 60.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "HIGH SCORE:"
+label_settings = SubResource("LabelSettings_tbwuq")
+horizontal_alignment = 1
+
+[node name="Score" type="Label" parent="Panel" unique_id=497395794]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -77.0
+offset_top = -42.0
+offset_right = 83.0
+offset_bottom = -1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "SCORE:"
+label_settings = SubResource("LabelSettings_wqhvx")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ReTryButton" type="Button" parent="Panel" unique_id=144112252]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -96.99988
+offset_top = 23.0
+offset_right = 1138.0001
+offset_bottom = 1231.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.17520693, 0.13164479)
+icon = ExtResource("2_wqhvx")
+flat = true
+
+[node name="TryLabel" type="Label" parent="Panel" unique_id=762824746]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -75.0
+offset_top = 46.0
+offset_right = 85.0
+offset_bottom = 87.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Try Again?"
+label_settings = SubResource("LabelSettings_racf3")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="pressed" from="Panel/ReTryButton" to="." method="_on_re_try_button_pressed"]

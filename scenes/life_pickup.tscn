@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://bwvrqs5r3ceoi"]
+
+[ext_resource type="Script" uid="uid://l2ri11cyi58n" path="res://assets/scripts/life_pickup.gd" id="1_8ojex"]
+[ext_resource type="Texture2D" uid="uid://di4ewlgaknoiy" path="res://assets/images/Export/Base/Small/Pickup_1_E_Small.png" id="1_rafur"]
+
+[node name="LifePickup" type="Area2D" unique_id=572921110]
+collision_layer = 8
+script = ExtResource("1_8ojex")
+
+[node name="SpriteLive" type="Sprite2D" parent="." unique_id=1028587088]
+texture = ExtResource("1_rafur")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1145521669]
+polygon = PackedVector2Array(-24, -8, -11, -8, -11, -7, -10, -8, -9, -9, -14, -9, -14, -12, -1, -22, 1, -22, 14, -12, 14, -9, 8, -9, 8, -8, 10, -8, 10, -7, 11, -7, 11, -8, 24, -8, 31, 3, 31, 7, 24, 18, 11, 18, 10, 17, 9, 18, 8, 18, 8, 21, 7, 22, -7, 22, -8, 21, -8, 18, -9, 17, -11, 17, -11, 18, -24, 18, -31, 7, -31, 3)
+
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." unique_id=928192148]
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="screen_exited" from="VisibleOnScreenNotifier2D" to="." method="_on_visible_on_screen_notifier_2d_screen_exited"]

@@ -1,0 +1,70 @@
+[gd_scene format=3 uid="uid://d6nvb6cnc3u7"]
+
+[ext_resource type="Script" uid="uid://dix4vdqijpjhj" path="res://assets/scripts/dashboard.gd" id="1_bi3rc"]
+[ext_resource type="FontFile" uid="uid://b6y5n6ecwmjc2" path="res://assets/fonts/Pixel Game.otf" id="1_sss21"]
+[ext_resource type="Texture2D" uid="uid://b8jxv0lh448lb" path="res://assets/images/Export/lifes/Lifes.png" id="3_meibj"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_bi3rc"]
+line_spacing = 1.0
+font = ExtResource("1_sss21")
+font_size = 48
+outline_color = Color(0.03529412, 0, 1, 1)
+shadow_color = Color(0, 0, 14.173416, 0.9137255)
+shadow_offset = Vector2(0.7, 1)
+
+[node name="Dashboard" type="Control" unique_id=1626713098]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_bi3rc")
+
+[node name="Score" type="Label" parent="." unique_id=430663392]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 23.0
+grow_horizontal = 2
+label_settings = SubResource("LabelSettings_bi3rc")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HBoxContainer" type="Node" parent="." unique_id=645946698]
+
+[node name="Heart1" type="TextureRect" parent="HBoxContainer" unique_id=2107741819]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -132.0
+offset_right = -106.0
+offset_bottom = 40.757576
+grow_horizontal = 0
+scale = Vector2(1.609558, 1.2681625)
+texture = ExtResource("3_meibj")
+expand_mode = 1
+
+[node name="Heart2" type="TextureRect" parent="HBoxContainer" unique_id=671784575]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -99.0
+offset_right = -73.0
+offset_bottom = 40.757576
+grow_horizontal = 0
+scale = Vector2(1.6095576, 1.2681625)
+texture = ExtResource("3_meibj")
+expand_mode = 1
+
+[node name="Heart3" type="TextureRect" parent="HBoxContainer" unique_id=232737543]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -66.0
+offset_right = -40.0
+offset_bottom = 40.757576
+grow_horizontal = 0
+scale = Vector2(1.6095575, 1.2681625)
+texture = ExtResource("3_meibj")
+expand_mode = 1

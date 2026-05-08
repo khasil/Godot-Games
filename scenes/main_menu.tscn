@@ -1,0 +1,64 @@
+[gd_scene format=3 uid="uid://byf0ipbxl0ffo"]
+
+[ext_resource type="Script" uid="uid://bbjsuyr40ewqy" path="res://assets/scripts/main_menu.gd" id="1_bqqt6"]
+[ext_resource type="Texture2D" uid="uid://wqvi6e62bumv" path="res://assets/images/Export/Fondo/Fondo3.png" id="1_l6cm7"]
+[ext_resource type="Texture2D" uid="uid://vkav4ue6kovc" path="res://assets/images/Export/Botones/BotonStart.png" id="2_ekxnf"]
+[ext_resource type="Texture2D" uid="uid://dc46crr07uag1" path="res://assets/images/Export/Botones/BotonOpciones.png" id="4_wu84c"]
+[ext_resource type="Texture2D" uid="uid://bmmfka2ly4ehh" path="res://assets/images/Export/Botones/Salir_escalado.jpeg" id="5_8ln24"]
+
+[node name="MainMenu" type="Control" unique_id=1289054777]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_bqqt6")
+
+[node name="Background" type="TextureRect" parent="." unique_id=552256578]
+custom_minimum_size = Vector2(540, 960)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_l6cm7")
+expand_mode = 1
+
+[node name="GridContainer" type="GridContainer" parent="Background" unique_id=509696124]
+layout_direction = 4
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 195.99998
+offset_top = -409.99994
+offset_right = 2273.0
+offset_bottom = 771.0
+grow_vertical = 0
+scale = Vector2(0.23181762, 0.2424522)
+
+[node name="ButtonStart" type="Button" parent="Background/GridContainer" unique_id=1653162127]
+layout_mode = 2
+size_flags_vertical = 8
+icon = ExtResource("2_ekxnf")
+flat = true
+
+[node name="ButtonControls" type="Button" parent="Background/GridContainer" unique_id=877191063]
+layout_mode = 2
+size_flags_vertical = 0
+icon = ExtResource("4_wu84c")
+flat = true
+
+[node name="ButtonQuit" type="Button" parent="Background/GridContainer" unique_id=2118481394]
+layout_mode = 2
+size_flags_vertical = 8
+icon = ExtResource("5_8ln24")
+flat = true
+
+[node name="Autor" type="Label" parent="." unique_id=1457458481]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+text = "BY  jHONATHAN DE LA TORRE"

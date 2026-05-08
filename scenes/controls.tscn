@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://b73jvkx6hdns6"]
+
+[ext_resource type="Texture2D" uid="uid://7xbvykge3prb" path="res://assets/images/Export/Fondo/controls.png" id="1_5tddo"]
+[ext_resource type="Script" uid="uid://x1ryyboqmcrk" path="res://assets/scripts/controls.gd" id="1_cywyo"]
+[ext_resource type="Texture2D" uid="uid://d5uboyn0kwkq" path="res://assets/images/Export/Botones/back.png" id="2_cywyo"]
+
+[node name="Controls" type="Control" unique_id=1106530136]
+custom_minimum_size = Vector2(540, 960)
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_cywyo")
+
+[node name="BackgroundControls" type="TextureRect" parent="." unique_id=1927918707]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_5tddo")
+expand_mode = 1
+
+[node name="MarginContainer" type="MarginContainer" parent="BackgroundControls" unique_id=835115214]
+layout_direction = 1
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 54.0
+offset_top = -267.0
+offset_right = 471.0
+offset_bottom = 351.0
+grow_vertical = 0
+scale = Vector2(0.4062556, 0.3522151)
+
+[node name="Back" type="Button" parent="BackgroundControls/MarginContainer" unique_id=646219708]
+layout_mode = 2
+icon = ExtResource("2_cywyo")
+flat = true
+
+[connection signal="pressed" from="BackgroundControls/MarginContainer/Back" to="." method="_on_back_pressed"]

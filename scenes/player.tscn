@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://cxx56cmtbhoi0"]
+
+[ext_resource type="Texture2D" uid="uid://cfy7oav0bd7hu" path="res://assets/images/Export/Base/Small/Ship_2_D_Small.png" id="1_3vyb7"]
+[ext_resource type="Script" uid="uid://bb36r417cme8l" path="res://assets/scripts/player.gd" id="1_g2els"]
+
+[node name="Player" type="CharacterBody2D" unique_id=1062663665 groups=["player"]]
+position = Vector2(1, 1)
+collision_mask = 6
+motion_mode = 1
+script = ExtResource("1_g2els")
+
+[node name="SpritePlayer2D" type="Sprite2D" parent="." unique_id=780032068]
+position = Vector2(-1.0000001, -1.4901161e-08)
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("1_3vyb7")
+
+[node name="CollisionPlayerPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1930324218]
+position = Vector2(-1, 4)
+polygon = PackedVector2Array(-26, -12, -25, -11, -24, -11, -24, -9, -23, -9, -23, -6, -22, -5, -21, -6, -19, -6, -20, -8, -13, -19, -10, -19, -10, -22, -9, -25, -8, -27, -8, -29, 0, -37, 8, -29, 8, -27, 9, -25, 10, -22, 10, -19, 12, -19, 20, -6, 21, -6, 21, -5, 22, -6, 23, -9, 24, -11, 26, -12, 28, -11, 29, -10, 29, -7, 30, -7, 30, -1, 33, 1, 43, 26, 19, 24, 18, 23, 17, 18, 15, 22, 5, 22, 5, 25, 0, 29, -5, 24, -5, 22, -15, 22, -17, 18, -19, 24, -43, 26, -34, 2, -30, -1, -30, -7, -29, -10)
+
+[node name="Boquilla" type="Marker2D" parent="." unique_id=318828333]
+position = Vector2(-1, -33)

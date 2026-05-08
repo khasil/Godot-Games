@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://533cbbs8rcuc"]
+
+[ext_resource type="PackedScene" uid="uid://c4ivxti3j2m1t" path="res://scenes/enemy.tscn" id="1_2mkpq"]
+[ext_resource type="Texture2D" uid="uid://dj7eelrqvusua" path="res://assets/images/Export/NoLight/Small/Missile_C_Small_NoLight.png" id="2_rxisy"]
+
+[node name="Zigzag" unique_id=358915075 instance=ExtResource("1_2mkpq")]
+rapidez = 400
+hp = 1
+points = 400
+fire_rate = 0.0
+can_shoot = false
+zigzag = true
+frecuencia = 3.0
+
+[node name="SpriteEnemy2D" parent="." index="0" unique_id=394839218]
+texture = ExtResource("2_rxisy")
+
+[node name="CollisionEnemyPolygon2D" parent="." index="1" unique_id=1121670666]
+polygon = PackedVector2Array(-0.6285776, -30.857107, 6.51428, -22.285679, 10.799994, -12.28568, 12.228566, -12.28568, 13.657138, -10.857108, 16.51428, -6.571394, 17.942854, -2.2856808, 17.942854, 3.4286046, 20.799995, 7.7143183, 22.228569, 14.857175, 20.799997, 16.285748, 15.085711, 16.285748, 13.657141, 20.57146, 12.228569, 22.000032, 9.371427, 26.285748, 7.9428554, 26.285748, 6.514284, 23.428604, -0.6285722, 30.57146, -4.9142866, 23.428604, -9.200001, 26.285748, -12.057144, 20.571465, -13.485716, 19.14289, -14.914288, 16.28575, -20.62857, 16.285751, -22.057142, 16.285751, -22.057144, 10.571465, -20.628572, 6.2857504, -17.771431, 3.4286077, -16.34286, 3.4286075, -17.771431, -0.8571067, -16.34286, -6.571391, -14.914289, -7.9999638, -13.762726, -10.072782, -10.628576, -13.714249, -7.7714334, -20.857107)
+
+[node name="VisibleOnScreenNotifier2D" parent="." index="2" unique_id=2110542806]
+position = Vector2(-1, -36)

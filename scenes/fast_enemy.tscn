@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://rpa7ospothn8"]
+
+[ext_resource type="PackedScene" uid="uid://c4ivxti3j2m1t" path="res://scenes/enemy.tscn" id="1_hu2wp"]
+[ext_resource type="Texture2D" uid="uid://bqfbwug1lce8x" path="res://assets/images/Export/Base/Small/Ship_1_C_Small.png" id="2_7dcje"]
+
+[node name="FastEnemy" unique_id=358915075 instance=ExtResource("1_hu2wp")]
+rapidez = 420
+hp = 1
+points = 200
+
+[node name="SpriteEnemy2D" parent="." index="0" unique_id=394839218]
+scale = Vector2(0.5, 0.6)
+texture = ExtResource("2_7dcje")
+
+[node name="CollisionEnemyPolygon2D" parent="." index="1" unique_id=1121670666]
+scale = Vector2(0.5, 0.6)
+
+[node name="VisibleOnScreenNotifier2D" parent="." index="2" unique_id=2110542806]
+scale = Vector2(0.5, 0.6)
